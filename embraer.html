@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Embraer Phenom 100EX 2026 — AeroVance</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  
+  <nav class="barra-nav">
+    <div class="container barra-nav__interno">
+      <a class="barra-nav__marca" href="index.html">✈ AeroVance Aviation</a>
+      <button class="barra-nav__botao-menu" id="botaoMenu" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="barra-nav__menu" id="menuNav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#catalogo">Aeronaves</a></li>
+        <li><a href="index.html#rodape">Contato</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  
+  <div class="area-detalhe">
+
+    
+    <div class="cartao-principal">
+      <div class="detalhe-destaque">
+        <div>
+          <img src="img/card/EMBRAER PHENOM 100EX 2026.png" class="imagem-aeronave" alt="Embraer Phenom 100EX 2026">
+        </div>
+        <div>
+          <h1 class="titulo-azul">Embraer Phenom 100EX 2026</h1>
+          <p class="descricao">
+            O Embraer Phenom 100EX 2026 representa a nova geração dos jatos executivos leves da Embraer.
+            Projetado para oferecer desempenho excepcional, baixo custo operacional e elevado conforto,
+            é ideal para viagens corporativas e particulares.
+          </p>
+          <p class="descricao">
+            Sua cabine moderna acomoda até cinco passageiros com amplo espaço interno, acabamento
+            sofisticado e sistema de entretenimento integrado. O cockpit Prodigy Touch proporciona uma
+            experiência de voo intuitiva e segura. Com excelente autonomia e alta confiabilidade,
+            o Phenom 100EX é uma das melhores opções para quem busca eficiência e luxo em um único avião.
+          </p>
+          <a href="index.html" class="botao-voltar">← Voltar</a>
+        </div>
+      </div>
+    </div>
+
+    
+    <h2 class="titulo-secao">Especificações Técnicas</h2>
+    <div class="grade-especificacoes">
+      <div class="cartao-info">
+        <h5>✈ Motores</h5>
+        <p>2 × Pratt &amp; Whitney PW617F1-E</p>
+      </div>
+      <div class="cartao-info">
+        <h5>👥 Capacidade</h5>
+        <p>Até 5 passageiros</p>
+      </div>
+      <div class="cartao-info">
+        <h5>📍 Autonomia</h5>
+        <p>2.182 km</p>
+      </div>
+      <div class="cartao-info">
+        <h5>🚀 Velocidade</h5>
+        <p>750 km/h</p>
+      </div>
+    </div>
+
+    
+    <h2 class="titulo-secao">Diferenciais</h2>
+    <div class="grade-diferenciais">
+      <div class="cartao-info cartao-info--esquerda">
+        <h4>💺 Cabine Premium</h4>
+        <p>Interior elegante, bancos em couro, iluminação LED e excelente conforto para viagens executivas.</p>
+      </div>
+      <div class="cartao-info cartao-info--esquerda">
+        <h4>🛰 Tecnologia</h4>
+        <p>Cockpit Garmin Prodigy Touch com telas digitais, piloto automático e navegação avançada.</p>
+      </div>
+      <div class="cartao-info cartao-info--esquerda">
+        <h4>💲 Economia</h4>
+        <p>Baixo custo operacional aliado a excelente desempenho e alta confiabilidade.</p>
+      </div>
+    </div>
+
+  </div>
+
+  
+  <footer class="rodape-simples">
+    <h5>AeroVance — Os melhores jatos executivos do Brasil</h5>
+    <p>Especialistas em compra e venda de aeronaves executivas.</p>
+    <p>© 2026 — Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    const botaoMenu = document.getElementById('botaoMenu');
+    const menuNav   = document.getElementById('menuNav');
+    botaoMenu.addEventListener('click', () => menuNav.classList.toggle('aberto'));
+    menuNav.querySelectorAll('a').forEach(link =>
+      link.addEventListener('click', () => menuNav.classList.remove('aberto'))
+    );
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aeronaves — AeroVance Aviation</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  
+  <nav class="barra-nav">
+    <div class="container barra-nav__interno">
+
+      <a class="barra-nav__marca" href="index.html">✈ AeroVance Aviation</a>
+
+      <button class="barra-nav__botao-menu" id="botaoMenu" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="barra-nav__menu" id="menuNav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#catalogo">Aeronaves</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#rodape">Contato</a></li>
+      </ul>
+
+    </div>
+  </nav>
+
+  
+  <div class="carrossel">
+    <div class="carrossel__trilha" id="trilhaCarrossel">
+      <div class="carrossel__item">
+        <img src="img/banner/jato.png" alt="Banner jato">
+      </div>
+      <div class="carrossel__item">
+        <img src="img/banner/canions.png" alt="Banner cânions">
+      </div>
+      <div class="carrossel__item">
+        <img src="img/banner/sol.png" alt="Banner pôr do sol">
+      </div>
+    </div>
+
+    <button class="carrossel__botao carrossel__botao--anterior" id="botaoAnterior" aria-label="Anterior">&#8249;</button>
+    <button class="carrossel__botao carrossel__botao--proximo"  id="botaoProximo"  aria-label="Próximo">&#8250;</button>
+
+    <div class="carrossel__indicadores" id="indicadoresCarrossel"></div>
+  </div>
+
+  
+  <section class="boas-vindas">
+    <div class="container">
+      <h1 class="boas-vindas__titulo">Bem-vindo à Aerovance</h1>
+      <p class="boas-vindas__subtitulo">
+        A melhor empresa de aviação do Brasil, oferecendo uma ampla variedade de aeronaves
+        para atender às suas necessidades de voo.
+      </p>
+    </div>
+  </section>
+
+  
+  <section id="catalogo" class="catalogo">
+    <div class="container">
+      <h2 class="catalogo__titulo">Aeronaves em Destaque</h2>
+
+      <div class="grade-aeronaves">
+
+        
+        <div class="cartao-aeronave">
+          <img src="img/card/PIPER MALIBU MIRAGE 2014.png" alt="Piper Malibu Mirage 2014">
+          <div class="cartao-aeronave__corpo">
+            <h5 class="cartao-aeronave__titulo">Piper Malibu Mirage 2014</h5>
+            <p class="cartao-aeronave__texto alinhado-esquerda">
+              Jato leve de cabine ampla, ideal para voos regionais com máxima eficiência e conforto.
+            </p>
+            <p class="cartao-aeronave__preco">R$ 14.900.000</p>
+            <a href="piper.html" class="botao-detalhes">Ver detalhes</a>
+          </div>
+        </div>
+
+        
+        <div class="cartao-aeronave">
+          <img src="img/card/BEECHCRAFT KING AIR C90B 2004.png" alt="Beechcraft King Air C90B 2004">
+          <div class="cartao-aeronave__corpo">
+            <h5 class="cartao-aeronave__titulo">Beechcraft King Air C90B 2004</h5>
+            <p class="cartao-aeronave__texto alinhado-esquerda">
+              Turboélice versátil, referência em robustez para operar em pistas curtas e não preparadas.
+            </p>
+            <p class="cartao-aeronave__preco">R$ 8.400.000</p>
+            <a href="king.html" class="botao-detalhes">Ver detalhes</a>
+          </div>
+        </div>
+
+        
+        <div class="cartao-aeronave">
+          <img src="img/card/EMBRAER PHENOM 100EX 2026.png" alt="Embraer Phenom 100EX 2026">
+          <div class="cartao-aeronave__corpo">
+            <h5 class="cartao-aeronave__titulo">Embraer Phenom 100EX 2026</h5>
+            <p class="cartao-aeronave__texto alinhado-esquerda">
+              O jato leve mais vendido do mundo, unindo desempenho, autonomia e tecnologia de ponta.
+            </p>
+            <p class="cartao-aeronave__preco">R$ 11.200.000</p>
+            <a href="embraer.html" class="botao-detalhes">Ver detalhes</a>
+          </div>
+        </div>
+
+        
+        <div class="cartao-aeronave">
+          <img src="img/card/AGUSTA AW169 2026.png" alt="AGUSTA AW169 2026">
+          <div class="cartao-aeronave__corpo">
+            <h5 class="cartao-aeronave__titulo">AGUSTA AW169 2026</h5>
+            <p class="cartao-aeronave__texto alinhado-esquerda">
+              Helicóptero bimotor de última geração, indicado para transporte executivo e missões críticas.
+            </p>
+            <p class="cartao-aeronave__preco">R$ 7.600.000</p>
+            <a href="agusta.html" class="botao-detalhes">Ver detalhes</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="depoimentos" class="depoimentos">
+    <div class="container">
+      <div class="centralizado">
+        <span class="secao-rotulo">Depoimentos</span>
+        <h2 class="secao-titulo">O que nossos clientes dizem</h2>
+      </div>
+
+      <div class="grade-depoimentos">
+
+        <div class="cartao-depoimento">
+          <img src="https://i.pravatar.cc/100?img=12" class="cartao-depoimento__foto" alt="Ricardo Almeida">
+          <div class="estrelas">★★★★★</div>
+          <p class="cartao-depoimento__texto">
+            "A negociação foi extremamente transparente. Acompanhei cada etapa da compra com total segurança."
+          </p>
+          <p class="cartao-depoimento__nome">Ricardo Almeida</p>
+          <p class="cartao-depoimento__cargo">Empresário</p>
+        </div>
+
+        <div class="cartao-depoimento">
+          <img src="https://i.pravatar.cc/100?img=47" class="cartao-depoimento__foto" alt="Patrícia Lemos">
+          <div class="estrelas">★★★★★</div>
+          <p class="cartao-depoimento__texto">
+            "Recebi toda a assessoria para importação, sem dor de cabeça com a documentação."
+          </p>
+          <p class="cartao-depoimento__nome">Patrícia Lemos</p>
+          <p class="cartao-depoimento__cargo">CEO de Holding</p>
+        </div>
+
+        <div class="cartao-depoimento">
+          <img src="https://i.pravatar.cc/100?img=33" class="cartao-depoimento__foto" alt="Marcos Vinícius">
+          <div class="estrelas">★★★★★</div>
+          <p class="cartao-depoimento__texto">
+            "Atendimento impecável do início ao fim. Recomendo a AeroVance para quem busca excelência."
+          </p>
+          <p class="cartao-depoimento__nome">Marcos Vinícius</p>
+          <p class="cartao-depoimento__cargo">Piloto e Investidor</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  
+  <footer id="rodape">
+    <div class="container">
+      <div class="rodape__grade">
+
+        <div>
+          <h2 class="rodape-logo">AEROVANCE</h2>
+          <p class="rodape-descricao">
+            Especialistas em aeronaves executivas, helicópteros e jatos desde 2008.
+            Oferecemos atendimento personalizado, segurança em cada negociação e as melhores
+            oportunidades para quem deseja adquirir uma aeronave de alto padrão.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="rodape-titulo">Navegação</h4>
+          <ul class="rodape-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#catalogo">Aeronaves</a></li>
+            <li><a href="#depoimentos">Depoimentos</a></li>
+            <li><a href="#rodape">Contato</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="rodape-titulo">Contato</h4>
+          <div class="rodape-contato">
+            <p><span class="icone">📞</span>(11) 4002-8922</p>
+            <p><span class="icone">✉</span>contato@aerovance.com.br</p>
+            <p><span class="icone">📍</span>Aeroporto de Congonhas — São Paulo</p>
+            <p><span class="icone">🕐</span>Segunda a Sexta • 08h às 18h</p>
+          </div>
+        </div>
+
+      </div>
+
+      <hr class="rodape__divisor">
+      <p class="rodape__direitos">
+        © 2026 <strong>AEROVANCE</strong> • Todos os direitos reservados.<br>
+        Desenvolvido para oferecer excelência em aviação executiva.
+      </p>
+    </div>
+  </footer>
+
+  
+  <script>
+    
+    const botaoMenu = document.getElementById('botaoMenu');
+    const menuNav   = document.getElementById('menuNav');
+    botaoMenu.addEventListener('click', () => menuNav.classList.toggle('aberto'));
+    menuNav.querySelectorAll('a').forEach(link =>
+      link.addEventListener('click', () => menuNav.classList.remove('aberto'))
+    );
+
+    
+    const trilha     = document.getElementById('trilhaCarrossel');
+    const indicadores = document.getElementById('indicadoresCarrossel');
+    const itens      = trilha.querySelectorAll('.carrossel__item');
+    let atual        = 0;
+
+    
+    itens.forEach((_, i) => {
+      const ponto = document.createElement('button');
+      ponto.className = 'carrossel__ponto' + (i === 0 ? ' ativo' : '');
+      ponto.setAttribute('aria-label', 'Slide ' + (i + 1));
+      ponto.addEventListener('click', () => irPara(i));
+      indicadores.appendChild(ponto);
+    });
+
+    function irPara(n) {
+      atual = (n + itens.length) % itens.length;
+      trilha.style.transform = `translateX(-${atual * 100}%)`;
+      indicadores.querySelectorAll('.carrossel__ponto').forEach((p, i) =>
+        p.classList.toggle('ativo', i === atual)
+      );
+    }
+
+    document.getElementById('botaoAnterior').addEventListener('click', () => irPara(atual - 1));
+    document.getElementById('botaoProximo').addEventListener('click',  () => irPara(atual + 1));
+
+    
+    setInterval(() => irPara(atual + 1), 4000);
+  </script>
+
+</body>
+</html>

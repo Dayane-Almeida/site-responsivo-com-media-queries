@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Piper Malibu Mirage 2014 — AeroVance</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  
+  <nav class="barra-nav">
+    <div class="container barra-nav__interno">
+      <a class="barra-nav__marca" href="index.html">✈ AeroVance Aviation</a>
+      <button class="barra-nav__botao-menu" id="botaoMenu" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="barra-nav__menu" id="menuNav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#catalogo">Aeronaves</a></li>
+        <li><a href="index.html#rodape">Contato</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  
+  <div class="area-detalhe">
+
+    
+    <div class="cartao-principal">
+      <div class="detalhe-destaque">
+        <div>
+          <img src="img/card/PIPER MALIBU MIRAGE 2014.png" class="imagem-aeronave" alt="Piper Malibu Mirage 2014">
+        </div>
+        <div>
+          <h1 class="titulo-azul">Piper Malibu Mirage 2014</h1>
+          <p class="descricao">
+            O Piper Malibu Mirage 2014 é um monomotor executivo de alto desempenho,
+            conhecido por sua excelente combinação de velocidade, autonomia e conforto.
+            Equipado com um potente motor turboélice, oferece uma experiência de voo
+            segura e eficiente para viagens particulares e executivas.
+          </p>
+          <p class="descricao">
+            Seu interior luxuoso possui acabamento premium, assentos confortáveis e
+            tecnologia embarcada que proporciona uma navegação moderna e confiável.
+            É uma excelente opção para quem busca um avião versátil, econômico e
+            com ótima capacidade para voos de média distância.
+          </p>
+          <a href="index.html" class="botao-voltar">← Voltar</a>
+        </div>
+      </div>
+    </div>
+
+    
+    <h2 class="titulo-secao">Especificações Técnicas</h2>
+    <div class="grade-especificacoes">
+      <div class="cartao-info">
+        <h5>🛩 Motor</h5>
+        <p>Lycoming TIO-540-A1A</p>
+      </div>
+      <div class="cartao-info">
+        <h5>👥 Passageiros</h5>
+        <p>Até 6 pessoas</p>
+      </div>
+      <div class="cartao-info">
+        <h5>📍 Autonomia</h5>
+        <p>1.200 km</p>
+      </div>
+      <div class="cartao-info">
+        <h5>🚀 Velocidade</h5>
+        <p>320 km/h</p>
+      </div>
+    </div>
+
+    
+    <h2 class="titulo-secao">Diferenciais</h2>
+    <div class="grade-diferenciais">
+      <div class="cartao-info cartao-info--esquerda">
+        <h4>💺 Conforto</h4>
+        <p>Cabine ampla, silenciosa e confortável para viagens longas.</p>
+      </div>
+      <div class="cartao-info cartao-info--esquerda">
+        <h4>🛰 Tecnologia</h4>
+        <p>Painel moderno com equipamentos de navegação e piloto automático.</p>
+      </div>
+      <div class="cartao-info cartao-info--esquerda">
+        <h4>🛡 Segurança</h4>
+        <p>Excelente estabilidade e alto padrão de confiabilidade em voo.</p>
+      </div>
+    </div>
+
+  </div>
+
+  
+  <footer class="rodape-simples">
+    <h5>AeroVance — As melhores aeronaves do Brasil</h5>
+    <p>Especialistas na venda de aeronaves executivas.</p>
+    <p>© 2026 — Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    const botaoMenu = document.getElementById('botaoMenu');
+    const menuNav   = document.getElementById('menuNav');
+    botaoMenu.addEventListener('click', () => menuNav.classList.toggle('aberto'));
+    menuNav.querySelectorAll('a').forEach(link =>
+      link.addEventListener('click', () => menuNav.classList.remove('aberto'))
+    );
+  </script>
+
+</body>
+</html>

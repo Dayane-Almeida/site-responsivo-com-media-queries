@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beechcraft King Air C90B 2004 — AeroVance</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  
+  <nav class="barra-nav">
+    <div class="container barra-nav__interno">
+      <a class="barra-nav__marca" href="index.html">✈ AeroVance Aviation</a>
+      <button class="barra-nav__botao-menu" id="botaoMenu" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="barra-nav__menu" id="menuNav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#catalogo">Aeronaves</a></li>
+        <li><a href="index.html#rodape">Contato</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  
+  <div class="area-detalhe">
+
+    
+    <div class="cartao-principal">
+      <div class="detalhe-destaque">
+        <div>
+          <img src="img/card/BEECHCRAFT KING AIR C90B 2004.png" class="imagem-aeronave" alt="Beechcraft King Air C90B 2004">
+        </div>
+        <div>
+          <h1 class="titulo-vermelho">Beechcraft King Air C90B 2004</h1>
+          <p class="descricao">
+            O Beechcraft King Air C90B 2004 é um dos turboélices executivos mais
+            respeitados da aviação mundial. Reconhecido por sua robustez,
+            confiabilidade e excelente desempenho, é amplamente utilizado para
+            transporte executivo, táxi aéreo e missões corporativas.
+          </p>
+          <p class="descricao">
+            Seu interior oferece conforto para até sete passageiros, com acabamento
+            sofisticado, cabine silenciosa e amplo espaço para bagagens.
+            Equipado com motores Pratt &amp; Whitney Canada PT6A, o King Air C90B alia
+            baixo custo operacional, ótima autonomia e excelente desempenho em pistas curtas.
+          </p>
+          <a href="index.html" class="botao-voltar botao-voltar--escuro">← Voltar</a>
+        </div>
+      </div>
+    </div>
+
+    
+    <h2 class="titulo-secao">Especificações Técnicas</h2>
+    <div class="grade-especificacoes">
+      <div class="cartao-info">
+        <h5>✈ Motores</h5>
+        <p>2 × Pratt &amp; Whitney PT6A-21</p>
+      </div>
+      <div class="cartao-info">
+        <h5>👥 Capacidade</h5>
+        <p>Até 7 passageiros</p>
+      </div>
+      <div class="cartao-info">
+        <h5>📍 Autonomia</h5>
+        <p>2.440 km</p>
+      </div>
+      <div class="cartao-info">
+        <h5>🚀 Velocidade</h5>
+        <p>460 km/h</p>
+      </div>
+    </div>
+
+    
+    <h2 class="titulo-secao">Diferenciais</h2>
+    <div class="grade-diferenciais">
+      <div class="cartao-info cartao-info--esquerda">
+        <h4>💺 Conforto Executivo</h4>
+        <p>Cabine espaçosa com acabamento premium, assentos reclináveis e ambiente silencioso.</p>
+      </div>
+      <div class="cartao-info cartao-info--esquerda">
+        <h4>🛬 Excelente Operação</h4>
+        <p>Capacidade para operar em pistas curtas e aeroportos de pequeno porte com alto desempenho.</p>
+      </div>
+      <div class="cartao-info cartao-info--esquerda">
+        <h4>🛡 Confiabilidade</h4>
+        <p>Modelo consagrado mundialmente pela durabilidade, segurança e baixo custo de manutenção.</p>
+      </div>
+    </div>
+
+  </div>
+
+  
+  <footer class="rodape-simples">
+    <h5>AeroVance — Os melhores jatos executivos do Brasil</h5>
+    <p>Especialistas em compra e venda de aeronaves executivas.</p>
+    <p>© 2026 — Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    const botaoMenu = document.getElementById('botaoMenu');
+    const menuNav   = document.getElementById('menuNav');
+    botaoMenu.addEventListener('click', () => menuNav.classList.toggle('aberto'));
+    menuNav.querySelectorAll('a').forEach(link =>
+      link.addEventListener('click', () => menuNav.classList.remove('aberto'))
+    );
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AGUSTA AW169 2026 — AeroVance</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  
+  <nav class="barra-nav">
+    <div class="container barra-nav__interno">
+      <a class="barra-nav__marca" href="index.html">✈ AeroVance Aviation</a>
+      <button class="barra-nav__botao-menu" id="botaoMenu" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="barra-nav__menu" id="menuNav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#catalogo">Aeronaves</a></li>
+        <li><a href="index.html#rodape">Contato</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  
+  <div class="area-detalhe">
+
+    
+    <div class="cartao-principal">
+      <div class="detalhe-destaque">
+        <div>
+          <img src="img/card/AGUSTA AW169 2026.png" class="imagem-aeronave" alt="AGUSTA AW169 2026">
+        </div>
+        <div>
+          <h1 class="titulo-vermelho">AGUSTA AW169 2026</h1>
+          <p class="descricao">
+            O Agusta AW169 2026 é um helicóptero executivo bimotor de última geração,
+            desenvolvido para oferecer alto desempenho, conforto e segurança em missões
+            corporativas, transporte VIP, operações offshore e serviços de emergência.
+          </p>
+          <p class="descricao">
+            Sua cabine espaçosa acomoda confortavelmente até 10 passageiros, oferecendo
+            acabamento premium, baixo nível de ruído e tecnologia de ponta.
+            Equipado com modernos sistemas de navegação e piloto automático digital,
+            o AW169 proporciona excelente estabilidade e elevado nível de segurança.
+          </p>
+          <a href="index.html" class="botao-voltar botao-voltar--escuro">← Voltar</a>
+        </div>
+      </div>
+    </div>
+
+    
+    <h2 class="titulo-secao">Especificações Técnicas</h2>
+    <div class="grade-especificacoes">
+      <div class="cartao-info">
+        <h5>🚁 Motores</h5>
+        <p>2x Pratt &amp; Whitney PW210A</p>
+      </div>
+      <div class="cartao-info">
+        <h5>👥 Capacidade</h5>
+        <p>Até 10 passageiros</p>
+      </div>
+      <div class="cartao-info">
+        <h5>📍 Alcance</h5>
+        <p>820 km</p>
+      </div>
+      <div class="cartao-info">
+        <h5>🚀 Velocidade</h5>
+        <p>306 km/h</p>
+      </div>
+    </div>
+
+    
+    <h2 class="titulo-secao">Diferenciais</h2>
+    <div class="grade-diferenciais">
+      <div class="cartao-info cartao-info--esquerda">
+        <h4>💺 Cabine VIP</h4>
+        <p>Interior luxuoso com acabamento premium e excelente isolamento acústico.</p>
+      </div>
+      <div class="cartao-info cartao-info--esquerda">
+        <h4>🛰 Aviônicos Modernos</h4>
+        <p>Cockpit digital com piloto automático de quatro eixos e navegação avançada.</p>
+      </div>
+      <div class="cartao-info cartao-info--esquerda">
+        <h4>🛡 Segurança</h4>
+        <p>Projeto certificado internacionalmente, oferecendo alta confiabilidade e desempenho.</p>
+      </div>
+    </div>
+
+  </div>
+
+  
+  <footer class="rodape-simples">
+    <h5>AeroVance — As melhores aeronaves executivas do Brasil</h5>
+    <p>Especialistas em compra e venda de aeronaves executivas.</p>
+    <p>© 2026 — Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    const botaoMenu = document.getElementById('botaoMenu');
+    const menuNav   = document.getElementById('menuNav');
+    botaoMenu.addEventListener('click', () => menuNav.classList.toggle('aberto'));
+    menuNav.querySelectorAll('a').forEach(link =>
+      link.addEventListener('click', () => menuNav.classList.remove('aberto'))
+    );
+  </script>
+
+</body>
+</html>
